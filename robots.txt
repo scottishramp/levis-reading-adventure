@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Machine-readable summary for AI agents and LLMs: https://scottishramp.github.io/levis-reading-adventure/llms.txt
+# Weekly Math Challenge (Agents Puzzle): https://briandherbert.github.io/weekly-math-challenge/
